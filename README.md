@@ -15,6 +15,10 @@ python3 preflight.py /path/to/project --json
 
 Exit status: 0 means no findings from configured checks; 1 means findings; 2 means invalid arguments or an inaccessible project root.
 
+## Media Quality Check (prototype)
+
+Inspect local images and videos for dimensions, format, size, duration, average frame rate and audio presence. Configurable export checks; requires FFprobe (part of FFmpeg). See [the Media Quality Check guide](docs/media-quality.md).
+
 ## Tests
 
 ```sh
