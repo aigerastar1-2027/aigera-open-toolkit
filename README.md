@@ -1,6 +1,6 @@
 # AIGERA Open Toolkit
 
-A small collection of local tools for AI-assisted and creative project workflows. This is a private development draft; no public release or usage claims are made.
+A small collection of local tools for AI-assisted and creative project workflows. The first tool is an experimental, dependency-free release checklist.
 
 ## Release Preflight (prototype)
 
@@ -27,4 +27,8 @@ This is a small heuristic checklist, not a comprehensive security or privacy aud
 
 ## Status
 
-Initial prototype. Licensing and public release are pending owner approval. Contributions and usage have not yet been established.
+Initial prototype (v0.1). Contributions and usage have not yet been established. Feedback and reproducible bug reports are welcome via repository issues.
+
+## License
+
+MIT, applicable to the software and documentation in this repository. See [LICENSE](LICENSE). This repository does not include proprietary AIGERA materials or personal information.
