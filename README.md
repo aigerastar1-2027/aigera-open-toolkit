@@ -1,2 +1,30 @@
-# aigera-open-toolkit
-Open-source tools for AI-assisted workflows, automation and creative productivity.
+# AIGERA Open Toolkit
+
+A small collection of local tools for AI-assisted and creative project workflows. This is a private development draft; no public release or usage claims are made.
+
+## Release Preflight (prototype)
+
+Review a project directory before sharing it. The tool checks required files, flags some sensitive filenames and credential-like text, and produces a human-readable or JSON report. It never intentionally modifies project files, sends data to a server, or prints matching credential values.
+
+Requires Python 3.10+; no third-party packages.
+
+```sh
+python3 preflight.py /path/to/project --require README.md --require LICENSE
+python3 preflight.py /path/to/project --json
+```
+
+Exit status: 0 means no findings from configured checks; 1 means findings; 2 means invalid arguments or an inaccessible project root.
+
+## Tests
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+## Limitations
+
+This is a small heuristic checklist, not a comprehensive security or privacy audit. It does not inspect binary files, large text files (over 512 KiB), Git history, symlink targets, or excluded dependency folders. False positives and false negatives are possible. Review all material manually before publishing; filenames themselves may contain sensitive information, so keep reports private as needed.
+
+## Status
+
+Initial prototype. Licensing and public release are pending owner approval. Contributions and usage have not yet been established.
